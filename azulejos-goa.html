@@ -64,20 +64,13 @@
             </div>
             <a class="btn-dark inline" href="https://www.behance.net/gallery/248924571/Art-of-the-azulejos-goas-coloured-tiles" target="_blank" rel="noopener">View on Behance <svg class="i " viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
           </section>
-          <section class="case-behance" aria-labelledby="behance-project-title">
+          <section class="case-behance publication-reader" data-flipbooks aria-labelledby="behance-project-title">
             <h2 class="display" id="behance-project-title">Explore the publication</h2>
             <p>Turn the pages to explore the complete publication. Zoom in for a closer look at its patterns and illustrations.</p>
-              <iframe
-                src="https://heyzine.com/flip-book/22d654fc45.html"
-                title="Art of the Azulejos — complete interactive publication"
-                width="900"
-                height="720"
-                loading="lazy"
-                allowfullscreen
-                allow="clipboard-write"
-                referrerpolicy="strict-origin-when-cross-origin">
-              </iframe>
-            <a class="case-publication-link" href="https://heyzine.com/flip-book/22d654fc45.html" target="_blank" rel="noopener">Open publication in a new tab ↗</a>
+            <div data-flipbook data-src="assets/booklets/azulejos" data-title="Art of the Azulejos" data-pdf="assets/booklets/azulejos/publication.pdf">
+              <a href="assets/booklets/azulejos/publication.pdf" target="_blank" rel="noopener">Open the publication as a PDF</a>
+            </div>
+            <a class="case-publication-link" href="assets/booklets/azulejos/publication.pdf" target="_blank" rel="noopener">Open full-resolution publication ↗</a>
           </section>
           <section class="case-process">
             <p class="case-category">Editorial approach</p>
@@ -85,7 +78,10 @@
             <p>The cover shows the joins between individual tiles. Seen up close, each tile holds a fragment of a tree, boat or building. Seen together, those fragments describe a single landscape.</p>
           </section>
           <div id="gallery"><div class="tabs"><div class="tabs-in"><span class="tab-on">Gallery</span></div></div>
-          <section class="gal"><div class="frame" data-optional><img src="assets/azulejos-latest.webp" alt="Art of the Azulejos" loading="lazy" decoding="async" class="" onerror="this.closest('[data-optional]')?.remove()||this.remove()"></div></section></div>
+          <section class="gal" aria-label="Azulejos of Goa brochure">
+            <button class="frame" type="button" data-enlarge aria-label="Enlarge the brochure outside"><img src="assets/booklets/azulejos/brochure-outside.png" width="2000" height="1414" alt="Azulejos of Goa brochure: cover, tile facts, and closing panel" loading="lazy" decoding="async"></button>
+            <button class="frame" type="button" data-enlarge aria-label="Enlarge the brochure inside"><img src="assets/booklets/azulejos/brochure-inside.png" width="2000" height="1414" alt="Azulejos of Goa brochure: origins, craft process, and cultural significance" loading="lazy" decoding="async"></button>
+          </section></div>
           <aside class="case-exploration" aria-labelledby="exploration-title">
             <p class="case-category">Proposed design study</p>
             <h3 id="exploration-title" class="display">One tile, three scales</h3>
@@ -113,5 +109,6 @@
 <script src="main.js" defer></script>
 <script src="extras-i18n.js" defer></script>
 <script src="extras.js" defer></script>
+<script src="flipbook.js" defer></script>
 </body>
 </html>
